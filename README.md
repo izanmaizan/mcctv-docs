@@ -26,8 +26,13 @@ Platform pemantauan kamera CCTV publik real-time untuk seluruh wilayah kota dan 
    - Dukungan penuh **Dark Mode** & Light Mode.
 4. **Deteksi AI di Perangkat (Client-Side)**:
    - Model COCO-SSD (`lite_mobilenet_v2`) dimuat sekali lalu disimpan di memori; tidak ada backend.
-   - Kontrol aktif/nonaktif, confidence `20%–90%`, filter kelas (orang, mobil, motor, bus, truk), dan toggle label skor (ikon ✓/✕).
-   - **Heatmap kepadatan kepulauan**: overlay berwarna gradien per sel grid (biru→kuning→oranye→merah) menunjukkan berapa banyak orang di tiap sel.
+   - **Detection**: toggle utama untuk mengaktifkan deteksi objek.
+   - **Bounding Box**: toggle di samping Detection, mengaktifkan tampilan kotak tepi objek.
+   - **Filter**: hanya muncul bila Bounding Box = ON, pilih kelas (orang, mobil, motor, bus, truk).
+   - **Confidence**: rentang `20%–90%`, mengatur threshold minimal score deteksi.
+   - **Score toggle**: ikon ✓/✕ di samping confidence, mengaktifkan/menonaktifkan label skor pada bounding box.
+   - **Heatmap**: overlay berwarna gradien per sel grid (biru→kuning→oranye→merah) menunjukkan kepadatan orang. Toggle independen, hanya aktif bila ada orang terdeteksi.
+   - **Heatmap Threshold**: kontrol +/- orang di bawah heatmap, tentukan banyak orang minimal untuk menampilkan heatmap.
 5. **PWA & Android APK Native**:
    - PWA dengan manifest, service worker, ikon maskable, dan mode standalone.
    - Dibungkus Capacitor; StatusBar integrasi, Safe Area insets, icon launcher kustom.
