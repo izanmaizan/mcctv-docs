@@ -62,6 +62,13 @@ Kiri: player polosan. Kanan: deteksi AI aktif dengan kotak objek dan label skor.
   <img src="docs/screenshots/06-player-vision.png" width="45%" alt="Player CCTV dengan deteksi AI">
 </p>
 
+### 4. Kontrol Deteksi AI
+Panel kontrol ringkas: toggle aktif, confidence, filter kelas, tombol skor ikon, dan ambang Aura.
+
+<p align="center">
+  <img src="docs/screenshots/07-player-controls.png" width="45%" alt="Kontrol deteksi AI">
+</p>
+
 ---
 
 ## Cara Build & Pengembangan
