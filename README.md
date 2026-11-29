@@ -55,7 +55,7 @@ Navigasi ke dalam wilayah (contoh: Kota Solok) dengan pencarian dan pilihan tata
 </p>
 
 ### 3. Pemutar CCTV Live — Polos vs Deteksi AI
-Kiri: player polosan. Kanan: deteksi AI aktif dengan kotak objek, label skor, dan aura kerumunan.
+Kiri: player polosan. Kanan: deteksi AI aktif dengan kotak objek dan label skor.
 
 <p align="center">
   <img src="docs/screenshots/05-player-plain.png" width="45%" alt="Player CCTV polosan">
