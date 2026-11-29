@@ -24,9 +24,13 @@ Platform pemantauan kamera CCTV publik real-time untuk seluruh wilayah kota dan 
    - Mode Grid (Card) dan Mode List (Daftar).
    - Pencarian kamera instan (`search filter`).
    - Dukungan penuh **Dark Mode** & Light Mode.
-4. **Android APK Native**:
-   - Dibungkus dengan Capacitor.
-   - StatusBar integrasi, Safe Area insets, icon launcher kustom.
+4. **Deteksi AI di Perangkat (Client-Side)**:
+   - Model COCO-SSD (`lite_mobilenet_v2`) dimuat sekali lalu disimpan di memori; tidak ada backend.
+   - Kontrol aktif/nonaktif, confidence `20%–90%`, filter kelas (orang, mobil, motor, bus, truk), dan toggle label skor.
+   - Aura kerumunan oranye menyala saat jumlah orang di area melewati ambang yang bisa diatur.
+5. **PWA & Android APK Native**:
+   - PWA dengan manifest, service worker, ikon maskable, dan mode standalone.
+   - Dibungkus Capacitor; StatusBar integrasi, Safe Area insets, icon launcher kustom.
 
 ---
 
@@ -50,11 +54,12 @@ Navigasi ke dalam wilayah (contoh: Kota Solok) dengan pencarian dan pilihan tata
   <img src="docs/screenshots/04-daftar-kamera-list.png" width="32%" alt="Daftar Kamera List">
 </p>
 
-### 3. Pemutar CCTV Live
-Halaman pemutaran stream aktif dengan kontrol zoom, flip, rotasi, dan informasi lokasi rinci.
+### 3. Pemutar CCTV Live — Polos vs Deteksi AI
+Kiri: player polosan. Kanan: deteksi AI aktif dengan kotak objek, label skor, dan aura kerumunan.
 
 <p align="center">
-  <img src="docs/screenshots/05-player.png" width="45%" alt="Player CCTV">
+  <img src="docs/screenshots/05-player-plain.png" width="45%" alt="Player CCTV polosan">
+  <img src="docs/screenshots/06-player-vision.png" width="45%" alt="Player CCTV dengan deteksi AI">
 </p>
 
 ---
